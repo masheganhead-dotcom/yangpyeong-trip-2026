@@ -3,193 +3,144 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>양평 2박3일 최종 · 6/28~30</title>
+<title>양평 2박3일 옵션북 · 6/28~30</title>
 <style>
   :root{
     --rec:#1f9d55; --rec-bg:#e9f8ef; --rev:#2563eb; --rev-bg:#e8f0fe;
-    --hold:#6b7280; --hold-bg:#f1f2f4; --warn:#dc2626; --warn-bg:#fdecec;
-    --amber:#b45309; --amber-bg:#fef3e2;
+    --hold:#6b7280; --warn:#dc2626; --warn-bg:#fdecec; --amber:#b45309; --amber-bg:#fef3e2;
     --ink:#161616; --sub:#5b5b5b; --line:#e7e7e7; --card:#fff; --bg:#f5f6f8;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:18px 12px 56px}
-  .wrap{max-width:920px;margin:0 auto}
-  header{background:linear-gradient(135deg,#0b3d2e,#11694a,#1f9d55);color:#fff;border-radius:18px;padding:26px 22px;margin-bottom:14px}
-  header h1{font-size:23px;font-weight:800;letter-spacing:-.5px}
-  header p{opacity:.9;margin-top:6px;font-size:14px}
-  .meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
-  .pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:5px 11px;border-radius:999px;font-size:12px}
-  .toc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:14px;font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 14px}
-  .toc a{color:var(--rev);text-decoration:none}
-  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
-  h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px}
-  table{width:100%;border-collapse:collapse;font-size:12.8px}
-  th,td{text-align:left;padding:9px 7px;border-bottom:1px solid var(--line);vertical-align:top}
-  th{background:#fafafa;font-weight:700;font-size:11.5px;color:var(--sub)}
-  .nm{font-weight:800}
-  .badge{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;white-space:nowrap}
-  .b-rec{background:var(--rec-bg);color:var(--rec)} .b-rev{background:var(--rev-bg);color:var(--rev)}
-  .b-hold{background:var(--hold-bg);color:var(--hold)} .b-warn{background:var(--warn-bg);color:var(--warn)} .b-amber{background:var(--amber-bg);color:var(--amber)}
-  .day{border-radius:14px;border:1px solid var(--line);padding:0;margin-bottom:14px;overflow:hidden}
-  .day .dh{padding:13px 16px;color:#fff;font-weight:800;font-size:15.5px}
-  .d1 .dh{background:#1f9d55} .d2 .dh{background:#2563eb} .d3 .dh{background:#6b7280}
-  .day .dh small{display:block;font-weight:600;font-size:12px;opacity:.92;margin-top:2px}
-  .tl{padding:8px 16px 14px}
-  .tl .row{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.3px}
-  .tl .row:last-child{border-bottom:none}
-  .tl .tm{flex:0 0 64px;font-weight:800;color:var(--sub)}
-  .tl .ds b{color:var(--ink)}
-  a{color:var(--rev);text-decoration:none}
-  .note{font-size:12.2px;color:var(--sub);background:#fafafa;border-radius:10px;padding:11px 13px;margin-top:10px}
-  .amber-box{background:var(--amber-bg);border:1px solid #f0d29a;border-radius:12px;padding:13px 15px;font-size:13px;color:#7a4a08}
+  body{font-family:system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding:18px 10px 56px}
+  .wrap{max-width:1000px;margin:0 auto}
+  header{background:linear-gradient(135deg,#0b3d2e,#11694a,#1f9d55);color:#fff;border-radius:18px;padding:24px 20px;margin-bottom:12px}
+  header h1{font-size:22px;font-weight:800}
+  header p{opacity:.9;margin-top:6px;font-size:13.5px}
+  .meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:5px 11px;border-radius:999px;font-size:11.5px}
+  .legend{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:13px;font-size:12px;color:var(--sub)}
+  .legend b{color:var(--ink)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:13px}
+  h2{font-size:16.5px;font-weight:800;margin-bottom:10px}
   .scroll{overflow-x:auto}
-  .vid{display:flex;flex-wrap:wrap;gap:8px}
-  .vid a{background:#ff000010;border:1px solid #ffd0d0;color:#c30000;padding:7px 10px;border-radius:9px;font-size:12px;font-weight:700}
-  footer{text-align:center;font-size:11.5px;color:var(--hold);margin-top:22px;line-height:1.7}
+  table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:560px}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+  th{background:#fafafa;font-weight:700;font-size:11px;color:var(--sub)}
+  .nm{font-weight:800;font-size:13px} .loc{color:var(--sub);font-size:11px}
+  .d{font-weight:800;font-size:12px;letter-spacing:1px}
+  .ok{color:var(--rec)} .no{color:var(--warn)} .qq{color:var(--amber)}
+  .yn{font-size:11px;font-weight:700}
+  .map a{display:inline-block;font-size:11px;font-weight:800;text-decoration:none;padding:3px 7px;border-radius:6px;margin-right:3px}
+  .ka{background:#fee500;color:#3a2e00} .na{background:#03c75a;color:#fff}
+  .note{font-size:12px;color:var(--sub);background:#fafafa;border-radius:10px;padding:10px 12px;margin-top:9px}
+  .amber-box{background:var(--amber-bg);border:1px solid #f0d29a;border-radius:12px;padding:12px 14px;font-size:12.5px;color:#7a4a08}
+  footer{text-align:center;font-size:11px;color:var(--hold);margin-top:20px;line-height:1.7}
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <header>
-  <h1>🏔️ 양평 2박 3일 · 최종본</h1>
-  <p>주니 · 리코 · 현세 · pac odd / 자차 · 숙소 루시올펜션(서종)</p>
+  <h1>🏔️ 양평 2박3일 · 옵션북</h1>
+  <p>고정 코스 ❌ · 차로 자유롭게 골라가기 · 숙소 루시올(서종)</p>
   <div class="meta">
     <span class="pill">📅 6/28(일)~30(화)</span>
-    <span class="pill">☀️ 비 거의 없음 · 한낮 30~31°C</span>
-    <span class="pill">🏠 루시올(서종, 명달계곡 옆)</span>
+    <span class="pill">☀️ 비 거의 없음 · 30~31°C</span>
+    <span class="pill">🗺️ 카·네 지도 링크 포함</span>
   </div>
 </header>
 
-<div class="toc">
-  <a href="#wx">날씨</a><a href="#d1">D1 일</a><a href="#d2">D2 월</a><a href="#d3">D3 화</a><a href="#opt">옵션 총정리</a><a href="#tip">준비물·팁</a>
+<div class="legend">
+  <b>보는 법</b> · 일/월/화 칸 = 그날 가는 게 되는지 (✅가능 / ❌휴무·불가 / ❓확인필요) · <b>예약</b> = 예약 필요 여부 · 영업시간은 마감 기준 · 지도 = <span class="ka" style="padding:1px 5px;border-radius:4px">카</span> 카카오맵 / <span class="na" style="padding:1px 5px;border-radius:4px">네</span> 네이버맵 (링크 패턴 200 확인)
 </div>
 
-<section id="wx">
-  <h2>🌤️ 날씨 (D-1 예보) — 비 걱정 ❌, 더위 ⭕</h2>
+<!-- 계곡 -->
+<section>
+  <h2>🏞️ 계곡 (전부 예약 불필요 · 상시개방 · 3일 다 가능)</h2>
   <div class="scroll"><table>
-    <tr><th>날</th><th>날씨</th><th>기온</th><th>강수</th><th>핵심</th></tr>
-    <tr><td>6/28 일</td><td>부분구름</td><td>30.5/19.6°C</td><td>비량 0mm (확률 41%)</td><td>흐려서 덜 더울 수도. 한때 지나가는 비 정도</td></tr>
-    <tr><td>6/29 월</td><td>흐림·이슬비</td><td>31/19.5°C</td><td>0.2mm</td><td>계곡 물놀이 굿(더위 식히기)</td></tr>
-    <tr><td>6/30 화</td><td>흐림</td><td>31.5/20.4°C</td><td>거의 0</td><td>복귀 평일이라 도로 한산</td></tr>
-  </table></div>
-  <div class="note">☀️ 핵심은 <b>더위</b>: 물·모자·선크림. 우산 1개만(혹시 지나가는 비). 야외·계곡 전부 진행 OK.</div>
-</section>
-
-<!-- DAY 1 -->
-<section id="d1" style="padding:0;border:none;background:none">
-<div class="day d1">
-  <div class="dh">DAY 1 — 6/28(일) · 동쪽 "문화" 라인 (메덩골)<small>12시 집결 → 동쪽 끝 메덩골 보고 서쪽 숙소로 한 방향 서진</small></div>
-  <div class="tl">
-    <div class="row"><div class="tm">12:00</div><div class="ds"><b>집결·출발</b> (한 차) · 일요일 오후라 6번국도 두물머리 구간 정체 가능 → 내비 보고 우회</div></div>
-    <div class="row"><div class="tm">~13:00</div><div class="ds"><b>점심</b> — 옥천냉면(일 영업) or 신내서울해장국(무휴). 더우니 시원한 냉면 추천</div></div>
-    <div class="row"><div class="tm">~14:30</div><div class="ds"><b>메덩골정원</b>(양동, 예약완료) — 6만평 인문학 정원. 입장마감 16:30 · ☀️물·모자 필수</div></div>
-    <div class="row"><div class="tm">~16:30</div><div class="ds"><b>구둔역</b>(지평) — 건축학개론·BTS 촬영 폐역, 감성 사진</div></div>
-    <div class="row"><div class="tm">~18:00</div><div class="ds"><b>저녁</b> — 한섬갈비(용문, 왕갈비) / 백업: 양평한우마을·용문산중앙식당</div></div>
-    <div class="row"><div class="tm">~19:30</div><div class="ds"><b>장보기</b> — 양평농협 하나로마트 본점(양평읍 남북로 96, ~21시) ※일요일 영업 네이버 확인</div></div>
-    <div class="row"><div class="tm">~20:00</div><div class="ds"><b>루시올 체크인</b> → 🔥바베큐·음악 (밤 20°C 쾌적)</div></div>
-  </div>
-</div>
-</section>
-
-<!-- DAY 2 -->
-<section id="d2" style="padding:0;border:none;background:none">
-<div class="day d2">
-  <div class="dh">DAY 2 — 6/29(월) · "계곡 + 자연" (전시관 휴무일)<small>월요일은 미술관·박물관 다 휴무 → 더위엔 계곡이 정답. 무휴 카포레로 전시 갈증 해소</small></div>
-  <div class="tl">
-    <div class="row"><div class="tm">오전</div><div class="ds"><b>명달계곡</b>(숙소 옆) or <b>벽계구곡</b> 물놀이 — 더위 식히기 핵심</div></div>
-    <div class="row"><div class="tm">점심</div><div class="ds">두물머리 핫도그 / 양수리 식당 (※서종 몽키가든은 월 휴무)</div></div>
-    <div class="row"><div class="tm">오후</div><div class="ds"><b>수종사</b>(두물머리 절벽 위 절경) + <b>두물머리</b> 산책</div></div>
-    <div class="row"><div class="tm">저녁무렵</div><div class="ds"><b>카포레</b>(강하, 건축 갤러리+루프탑 남한강뷰, 무휴) — 전시+카페 한 번에</div></div>
-    <div class="row"><div class="tm">밤</div><div class="ds">루시올 — 음악·수다·놀기</div></div>
-  </div>
-</div>
-</section>
-
-<!-- DAY 3 -->
-<section id="d3" style="padding:0;border:none;background:none">
-<div class="day d3">
-  <div class="dh">DAY 3 — 6/30(화) · "풍경" 마무리 + 복귀<small>체크아웃하고 서쪽(서울 방향) 강변 라인 훑으며 복귀. 평일이라 한산</small></div>
-  <div class="tl">
-    <div class="row"><div class="tm">~11:00</div><div class="ds"><b>체크아웃</b></div></div>
-    <div class="row"><div class="tm">낮</div><div class="ds"><b>강뷰 대형카페 브런치</b> — 구벼울 / 강이다 / 카페이연 중 1</div></div>
-    <div class="row"><div class="tm">오후</div><div class="ds"><b>세미원</b>(연꽃) or 두물머리 마저 → 서울 복귀</div></div>
-    <div class="row"><div class="tm">옵션</div><div class="ds">의욕·시간 되면 <b>뮤지엄산</b>(원주, 안도 다다오·터렐) — 단 동쪽이라 복귀와 반대, 무리하면 패스</div></div>
-  </div>
-</div>
-</section>
-
-<!-- OPTIONS -->
-<section id="opt">
-  <h2>🗂️ 옵션 총정리 (차 있으니 골라서)</h2>
-
-  <p style="font-weight:800;font-size:13.5px;margin:4px 0 6px">🏞️ 계곡 (더위 식히기)</p>
-  <div class="scroll"><table>
-    <tr><th>곳</th><th>위치</th><th>특징</th></tr>
-    <tr><td class="nm">명달계곡</td><td>서종(숙소 옆)</td><td>오지·얕음·숲그늘·한적 ★접근 최고</td></tr>
-    <tr><td class="nm">벽계구곡</td><td>서종</td><td>9곡·천연수영장·얕음</td></tr>
-    <tr><td class="nm">사나사계곡</td><td>옥천(동쪽)</td><td>용문산 1급수·수량 안정 (좀 멈)</td></tr>
-    <tr><td class="nm">중원계곡</td><td>용문(동쪽)</td><td>도보 폭포·맑음</td></tr>
-  </table></div>
-
-  <p style="font-weight:800;font-size:13.5px;margin:12px 0 6px">🎨 전시·문화·풍경</p>
-  <div class="scroll"><table>
-    <tr><th>곳</th><th>위치</th><th>입장</th><th>운영(28/29/30)</th></tr>
-    <tr><td class="nm">메덩골정원</td><td>양동</td><td>예약완료</td><td>일 ✅(메인)</td></tr>
-    <tr><td class="nm">카포레(갤러리)</td><td>강하</td><td>8천</td><td>무휴 ✅✅✅</td></tr>
-    <tr><td class="nm">수종사(절경)</td><td>운길산</td><td>무료</td><td>상시 ✅✅✅</td></tr>
-    <tr><td class="nm">용문사 은행나무</td><td>용문</td><td>무료</td><td>상시 ✅✅✅</td></tr>
-    <tr><td class="nm">구둔역(폐역)</td><td>지평</td><td>무료</td><td>상시 ✅✅✅</td></tr>
-    <tr><td class="nm">두물머리</td><td>양서</td><td>무료</td><td>상시 ✅✅✅</td></tr>
-    <tr><td class="nm">세미원(연꽃)</td><td>양서</td><td>5천</td><td>✅✅✅(연꽃철)</td></tr>
-    <tr><td class="nm">구하우스(워홀·호크니)</td><td>서종</td><td>1.5만</td><td>일 ✅ / 월·화 ❌</td></tr>
-    <tr><td class="nm">뮤지엄산(안도 다다오)</td><td>원주(차 22km)</td><td>2.3만~</td><td>일·화 ✅ / 월 ❌</td></tr>
-  </table></div>
-
-  <p style="font-weight:800;font-size:13.5px;margin:12px 0 6px">🍜 맛집</p>
-  <div class="scroll"><table>
-    <tr><th>가게</th><th>메뉴</th><th>휴무 주의</th></tr>
-    <tr><td class="nm">한섬갈비(용문)</td><td>돼지양념왕갈비</td><td>영업시간 전화확인 031-774-3488</td></tr>
-    <tr><td class="nm">양평한우마을(강하)</td><td>한우 정육식당·회식</td><td>—</td></tr>
-    <tr><td class="nm">용문산중앙식당(용문)</td><td>더덕 산채정식·블루리본</td><td>~20시</td></tr>
-    <tr><td class="nm">옥천냉면(옥천)</td><td>냉면+완자</td><td><span class="badge b-warn">월 휴무</span></td></tr>
-    <tr><td class="nm">신내/어무이맛 해장국(양평읍)</td><td>해장국</td><td>아침·해장</td></tr>
-    <tr><td class="nm">지평공이막국수(지평)</td><td>막국수+지평막걸리</td><td>—</td></tr>
-  </table></div>
-
-  <p style="font-weight:800;font-size:13.5px;margin:12px 0 6px">☕ 강뷰 카페</p>
-  <div class="scroll"><table>
-    <tr><th>카페</th><th>위치</th><th>특징</th></tr>
-    <tr><td class="nm">구벼울</td><td>옥천</td><td>남한강뷰 대형·소금빵 (월 영업)</td></tr>
-    <tr><td class="nm">강이다</td><td>양서</td><td>북한강 정면뷰·초대형 (월 영업)</td></tr>
-    <tr><td class="nm">카페이연</td><td>개군</td><td>남한강뷰 2층 테라스</td></tr>
-    <tr><td class="nm">하우스베이커리</td><td>서종</td><td>한옥+북한강뷰 (숙소 근처)</td></tr>
-    <tr><td class="nm">카포레 루프탑</td><td>강하</td><td>4층 남한강 조망+갤러리</td></tr>
+    <tr><th>장소</th><th>일</th><th>월</th><th>화</th><th>예약</th><th>특징</th><th>지도</th></tr>
+    <tr><td><span class="nm">명달계곡</span><br><span class="loc">서종·숙소 옆</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>오지·얕음·숲그늘·한적 ★접근최고</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=명달계곡">카</a><a class="na" href="https://map.naver.com/p/search/명달계곡">네</a></td></tr>
+    <tr><td><span class="nm">벽계구곡</span><br><span class="loc">서종</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>9곡·천연수영장·얕음</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=벽계구곡">카</a><a class="na" href="https://map.naver.com/p/search/벽계구곡">네</a></td></tr>
+    <tr><td><span class="nm">사나사계곡</span><br><span class="loc">옥천(동)</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>용문산 1급수·수량 안정</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=사나사계곡">카</a><a class="na" href="https://map.naver.com/p/search/사나사계곡">네</a></td></tr>
+    <tr><td><span class="nm">중원계곡</span><br><span class="loc">용문(동)</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>도보 폭포·맑음</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=중원계곡 양평">카</a><a class="na" href="https://map.naver.com/p/search/중원계곡 양평">네</a></td></tr>
   </table></div>
 </section>
 
-<section id="vid" style="padding-top:4px">
-  <h2 style="font-size:15px">📺 미리보기 (작동확인✅)</h2>
-  <div class="vid">
-    <a href="https://www.youtube.com/watch?v=6CuuRGjVNmQ">▶ 두물머리 완벽코스</a>
-    <a href="https://www.youtube.com/watch?v=-2zkAsqXqbA">▶ 세미원·두물머리</a>
-    <a href="https://www.youtube.com/watch?v=rIcd0u8QYyc">▶ 용문사</a>
-  </div>
+<!-- 전시·풍경 -->
+<section>
+  <h2>🎨 전시·정원·풍경 명소</h2>
+  <div class="scroll"><table>
+    <tr><th>장소</th><th>일</th><th>월</th><th>화</th><th>예약</th><th>영업/입장</th><th>지도</th></tr>
+    <tr><td><span class="nm">메덩골정원</span><br><span class="loc">양동</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d ok">✅</td><td class="yn no">예약필수(완료)</td><td>10~18시(입장 16:30)·월휴</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=메덩골정원">카</a><a class="na" href="https://map.naver.com/p/search/메덩골정원">네</a></td></tr>
+    <tr><td><span class="nm">카포레</span><br><span class="loc">강하·갤러리+루프탑</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>10~20시·무휴 (갤러리 8천)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=카포레 양평">카</a><a class="na" href="https://map.naver.com/p/search/카포레 양평">네</a></td></tr>
+    <tr><td><span class="nm">수종사</span><br><span class="loc">운길산·두물머리 절경</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>상시·무료(진입로 좁음)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=수종사">카</a><a class="na" href="https://map.naver.com/p/search/수종사">네</a></td></tr>
+    <tr><td><span class="nm">용문사 은행나무</span><br><span class="loc">용문</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>상시·무료(주차료)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=용문사 양평">카</a><a class="na" href="https://map.naver.com/p/search/용문사 양평">네</a></td></tr>
+    <tr><td><span class="nm">두물머리</span><br><span class="loc">양서</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>24시간·무료(주차 유료)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=두물머리">카</a><a class="na" href="https://map.naver.com/p/search/두물머리">네</a></td></tr>
+    <tr><td><span class="nm">세미원</span><br><span class="loc">양서·연꽃정원</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>09~18시·6월 무휴(5천)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=세미원">카</a><a class="na" href="https://map.naver.com/p/search/세미원">네</a></td></tr>
+    <tr><td><span class="nm">더그림</span><br><span class="loc">옥천·정원카페</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>평일 10~18:10/주말~18:40·무휴(1만)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=더그림 양평">카</a><a class="na" href="https://map.naver.com/p/search/더그림 양평">네</a></td></tr>
+    <tr><td><span class="nm">소나기마을</span><br><span class="loc">서종·황순원문학촌</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>09:30~18시·월휴(2천)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=황순원문학촌 소나기마을">카</a><a class="na" href="https://map.naver.com/p/search/황순원문학촌 소나기마을">네</a></td></tr>
+    <tr><td><span class="nm">양평곤충박물관</span><br><span class="loc">옥천</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>09:30~18시·월휴(3천)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=양평곤충박물관">카</a><a class="na" href="https://map.naver.com/p/search/양평곤충박물관">네</a></td></tr>
+    <tr><td><span class="nm">구하우스 미술관</span><br><span class="loc">서종·워홀/호크니</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d no">❌</td><td class="yn ok">불필요</td><td>일 10:30~17:30·<b>월·화 휴관</b>(1.5만)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=구하우스미술관">카</a><a class="na" href="https://map.naver.com/p/search/구하우스미술관">네</a></td></tr>
+    <tr><td><span class="nm">뮤지엄산</span><br><span class="loc">원주(차 22km)·안도다다오</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d ok">✅</td><td class="yn qq">현장가능(예약권장)</td><td>10~18시(입장 17시)·월휴(2.3만~)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=뮤지엄산">카</a><a class="na" href="https://map.naver.com/p/search/뮤지엄산">네</a></td></tr>
+    <tr><td><span class="nm">마나스아트센터</span><br><span class="loc">강상·아프리카조각</span></td><td class="d qq">❓</td><td class="d qq">❓</td><td class="d qq">❓</td><td class="yn ok">불필요</td><td>11~19시·무료 ⚠️휴무 확인(031-774-5121)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=마나스아트센터">카</a><a class="na" href="https://map.naver.com/p/search/마나스아트센터">네</a></td></tr>
+    <tr><td><span class="nm">들꽃수목원</span><br><span class="loc">양평읍</span></td><td class="d qq">❓</td><td class="d qq">❓</td><td class="d qq">❓</td><td class="yn ok">불필요</td><td>09:30~18시 ⚠️정상영업 확인(031-772-1800)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=양평 들꽃수목원">카</a><a class="na" href="https://map.naver.com/p/search/양평 들꽃수목원">네</a></td></tr>
+  </table></div>
 </section>
 
-<section id="tip">
-  <h2>🎒 준비물 · 팁</h2>
+<!-- 맛집 -->
+<section>
+  <h2>🍜 맛집</h2>
+  <div class="scroll"><table>
+    <tr><th>가게</th><th>일</th><th>월</th><th>화</th><th>예약</th><th>메뉴 / 영업</th><th>지도</th></tr>
+    <tr><td><span class="nm">한섬갈비</span><br><span class="loc">용문</span></td><td class="d qq">❓</td><td class="d qq">❓</td><td class="d qq">❓</td><td class="yn ok">불필요</td><td>돼지왕갈비 · ⚠️영업시간 전화(031-774-3488)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=한섬갈비 용문">카</a><a class="na" href="https://map.naver.com/p/search/한섬갈비 용문">네</a></td></tr>
+    <tr><td><span class="nm">양평한우마을</span><br><span class="loc">강하·정육식당</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>한우 골라구이 · 11~22시</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=양평한우마을">카</a><a class="na" href="https://map.naver.com/p/search/양평한우마을">네</a></td></tr>
+    <tr><td><span class="nm">용문산중앙식당</span><br><span class="loc">용문</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>더덕 산채정식·블루리본 · 09~20시</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=용문산중앙식당">카</a><a class="na" href="https://map.naver.com/p/search/용문산중앙식당">네</a></td></tr>
+    <tr><td><span class="nm">옥천냉면 본점</span><br><span class="loc">옥천</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>냉면+완자 · 11~19:50·<b>월휴</b></td><td class="map"><a class="ka" href="https://map.kakao.com/?q=옥천냉면 본점">카</a><a class="na" href="https://map.naver.com/p/search/옥천냉면 본점">네</a></td></tr>
+    <tr><td><span class="nm">옥천함흥냉면</span><br><span class="loc">옥천</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>함흥냉면 · 10:30~19:30·수휴(우리날짜 OK)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=옥천함흥냉면">카</a><a class="na" href="https://map.naver.com/p/search/옥천함흥냉면">네</a></td></tr>
+    <tr><td><span class="nm">신내서울해장국</span><br><span class="loc">양평읍</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>해장국 · 06:30~20시·무휴</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=양평신내서울해장국">카</a><a class="na" href="https://map.naver.com/p/search/양평신내서울해장국">네</a></td></tr>
+    <tr><td><span class="nm">어무이맛양평해장국</span><br><span class="loc">양평읍</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>선지해장국 · 06:30~21시(BT15~16)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=어무이맛양평해장국">카</a><a class="na" href="https://map.naver.com/p/search/어무이맛양평해장국">네</a></td></tr>
+    <tr><td><span class="nm">지평공이막국수</span><br><span class="loc">지평·막걸리 옆</span></td><td class="d qq">❓</td><td class="d qq">❓</td><td class="d qq">❓</td><td class="yn ok">불필요</td><td>막국수 · ⚠️영업시간 확인</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=지평공이막국수">카</a><a class="na" href="https://map.naver.com/p/search/지평공이막국수">네</a></td></tr>
+    <tr><td><span class="nm">몽키가든</span><br><span class="loc">서종·태국요리</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d no">❌</td><td class="yn no">예약불가·웨이팅</td><td>팟타이/분짜 · 11~21시·<b>월·화휴</b></td><td class="map"><a class="ka" href="https://map.kakao.com/?q=몽키가든 양평">카</a><a class="na" href="https://map.naver.com/p/search/몽키가든 양평">네</a></td></tr>
+    <tr><td><span class="nm">양평용칼국수</span><br><span class="loc">양평읍·점심만</span></td><td class="d no">❌</td><td class="d ok">✅</td><td class="d ok">✅</td><td class="yn ok">불필요</td><td>손칼국수 · 10~14시·<b>일휴</b></td><td class="map"><a class="ka" href="https://map.kakao.com/?q=양평용칼국수">카</a><a class="na" href="https://map.naver.com/p/search/양평용칼국수">네</a></td></tr>
+  </table></div>
+</section>
+
+<!-- 카페 -->
+<section>
+  <h2>☕ 카페 (전부 예약 불필요)</h2>
+  <div class="scroll"><table>
+    <tr><th>카페</th><th>일</th><th>월</th><th>화</th><th>영업</th><th>특징</th><th>지도</th></tr>
+    <tr><td><span class="nm">구벼울</span><br><span class="loc">옥천</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td>10~21시·무휴</td><td>남한강뷰 대형·소금빵</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=구벼울">카</a><a class="na" href="https://map.naver.com/p/search/구벼울">네</a></td></tr>
+    <tr><td><span class="nm">강이다</span><br><span class="loc">양서</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td>10~21시·무휴</td><td>북한강 정면뷰·초대형·브런치</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=강이다 양평">카</a><a class="na" href="https://map.naver.com/p/search/강이다 양평">네</a></td></tr>
+    <tr><td><span class="nm">수수</span><br><span class="loc">양서·두물머리</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td>10~22시(확인)</td><td>북한강뷰·통창·테라스</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=수수 두물머리">카</a><a class="na" href="https://map.naver.com/p/search/수수 두물머리">네</a></td></tr>
+    <tr><td><span class="nm">하우스베이커리</span><br><span class="loc">서종·숙소근처</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td>10~20시(확인)</td><td>한옥+북한강뷰·잔디</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=하우스베이커리 양평">카</a><a class="na" href="https://map.naver.com/p/search/하우스베이커리 양평">네</a></td></tr>
+    <tr><td><span class="nm">테라로사 서종</span><br><span class="loc">서종</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td>09~21시·무휴</td><td>스페셜티 로스터리 대형</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=테라로사 서종점">카</a><a class="na" href="https://map.naver.com/p/search/테라로사 서종점">네</a></td></tr>
+    <tr><td><span class="nm">카페이연</span><br><span class="loc">개군</span></td><td class="d ok">✅</td><td class="d ok">✅</td><td class="d ok">✅</td><td>10~20시</td><td>남한강뷰 2층 테라스</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=카페 이연 양평">카</a><a class="na" href="https://map.naver.com/p/search/카페 이연 양평">네</a></td></tr>
+    <tr><td><span class="nm">브리즈131</span><br><span class="loc">옥천</span></td><td class="d ok">✅</td><td class="d no">❌</td><td class="d ok">✅</td><td>10~18:30·<b>월휴</b></td><td>조경·정원 브런치(객단가↑)</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=브리즈131">카</a><a class="na" href="https://map.naver.com/p/search/브리즈131">네</a></td></tr>
+  </table></div>
+</section>
+
+<!-- 숙소/마트 -->
+<section>
+  <h2>🏠 숙소 · 🛒 마트</h2>
+  <div class="scroll"><table>
+    <tr><th>장소</th><th>정보</th><th>지도</th></tr>
+    <tr><td><span class="nm">루시올펜션</span><br><span class="loc">서종·예약완료</span></td><td>독채·명달계곡 옆 · 체크인15/아웃11 · ☎010-6391-2028</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=양평 루시올펜션">카</a><a class="na" href="https://map.naver.com/p/search/양평 루시올펜션">네</a></td></tr>
+    <tr><td><span class="nm">양평농협 하나로마트</span><br><span class="loc">양평읍·장보기</span></td><td>남북로 96 · 08~21시 · ※일요일 영업 네이버 확인</td><td class="map"><a class="ka" href="https://map.kakao.com/?q=양평농협 하나로마트">카</a><a class="na" href="https://map.naver.com/p/search/양평농협 하나로마트">네</a></td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>🧭 동선 참고 (효율만)</h2>
   <div class="amber-box">
-    🥵 <b>더위(30~31°C)</b> — 물·모자·선크림·시원한 옷. 메덩골 6만평 걷기라 양산/모자 도움.<br>
-    🛒 <b>장보기</b> — 미리 사서 차에 두지 말 것(더위에 상함). 6/28 저녁 <b>양평읍 하나로마트</b>(~21시)에서 사서 바로 냉장고.<br>
-    🌧️ 우산 1개(혹시 지나가는 비) · 🩴 계곡 아쿠아슈즈 · 🔌 블루투스 스피커.<br>
-    🚗 음주운전 금지 — 숙소 도착 후 차 세워두고. · 메덩골 예약시간·한섬갈비 영업은 출발 전 한 번 확인.
+    숙소가 <b>서쪽(서종)</b>이라 — <b>메덩골(양동·동쪽 끝)은 일요일에 묶어서</b> 동쪽 한 번에 처리(메덩골+용문 라인 식사·계곡). 두물머리·세미원·수종사·서종/강하 카페·구하우스는 <b>서쪽</b>이라 숙소 근처(월·화)에 묶으면 헛걸음 없음.<br>
+    🥵 더위 → 계곡은 낮, 정원·메덩골은 모자·물. 🛒 장은 첫날 저녁 후 하나로마트. 🌧️ 우산 1개.
   </div>
 </section>
 
 <footer>
-  양평 2박3일 최종 · 6/28(일)~30(화) · 갱신 2026-06-27(D-1)<br>
-  날씨=Open-Meteo D-1 예보 / 운영·휴무·링크 팩트체크 / 실시간 교통은 당일 내비 · 일부 영업시간은 가기 전 확인
+  양평 2박3일 옵션북 · 6/28(일)~30(화) · 갱신 2026-06-27<br>
+  ✅가능 ❌휴무 ❓확인필요 · 지도=카카오/네이버 검색링크(200 확인) · 일부 영업시간 "확인"은 가기 전 네이버지도 당일 확인
 </footer>
 
 </div>
